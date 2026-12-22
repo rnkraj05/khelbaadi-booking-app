@@ -1,0 +1,16 @@
+{
+  "name": "khelbaadi-slot-booking",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Slot booking API and booking page for Khelbaadi Turfs (fictional). Torodo Full Stack Development, Task 2.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "demo": "node --disable-warning=ExperimentalWarning server.js --now=2026-12-18T16:30:00+05:30",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "replay": "node --disable-warning=ExperimentalWarning tools/replay.js"
+  }
+}

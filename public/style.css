@@ -1,0 +1,50 @@
+:root {
+  --ink: #1f2430;
+  --muted: #5b6272;
+  --line: #d9dce3;
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --accent: #1d6b4f;
+  --accent-ink: #ffffff;
+  --held: #b7791f;
+  --booked: #6b7280;
+  --error: #b42318;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+.top { padding: 1.25rem 1rem; background: var(--accent); color: var(--accent-ink); }
+.brand { margin: 0; font-size: 1.4rem; font-weight: 700; }
+.brand span { font-weight: 400; font-size: 0.9rem; opacity: 0.85; }
+.tag { margin: 0.25rem 0 0; opacity: 0.9; }
+main { max-width: 56rem; margin: 0 auto; padding: 1rem; }
+.pickers { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: end; }
+label { display: grid; gap: 0.25rem; font-size: 0.9rem; color: var(--muted); }
+select, input, button { font: inherit; padding: 0.5rem 0.65rem; border-radius: 0.5rem; border: 1px solid var(--line); }
+button { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); cursor: pointer; }
+button[disabled] { opacity: 0.5; cursor: not-allowed; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f4b400; outline-offset: 2px; }
+.status { min-height: 1.5rem; color: var(--muted); }
+.grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 0.6rem; }
+.grid button { width: 100%; text-align: left; background: var(--card); color: var(--ink); border: 1px solid var(--line); display: grid; gap: 0.15rem; }
+.grid button .time { font-weight: 700; }
+.grid button .price { color: var(--muted); }
+.grid button.free { border-left: 6px solid var(--accent); }
+.grid button.held { border-left: 6px solid var(--held); }
+.grid button.booked { border-left: 6px solid var(--booked); text-decoration: line-through; }
+.grid button.closed { border-left: 6px solid var(--line); color: var(--muted); }
+.legend { display: flex; gap: 0.5rem; flex-wrap: wrap; font-size: 0.85rem; }
+.chip { padding: 0.15rem 0.5rem; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
+.chip.free { border-color: var(--accent); }
+.chip.held { border-color: var(--held); }
+.chip.booked { border-color: var(--booked); }
+dialog { border: none; border-radius: 0.75rem; max-width: 26rem; width: calc(100% - 2rem); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2); }
+dialog form, dialog > div { display: grid; gap: 0.75rem; }
+.actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.actions button + button { background: var(--card); color: var(--ink); border-color: var(--line); }
+.error { color: var(--error); min-height: 1.2rem; margin: 0; }
+.countdown strong { font-variant-numeric: tabular-nums; }
+footer { max-width: 56rem; margin: 2rem auto; padding: 0 1rem; color: var(--muted); font-size: 0.85rem; }

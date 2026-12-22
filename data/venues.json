@@ -1,0 +1,71 @@
+{
+  "timezone": "Asia/Kolkata",
+  "venues": [
+    {
+      "id": "VN",
+      "name": "Khelbaadi Vijay Nagar",
+      "area": "Vijay Nagar, Indore",
+      "opens": "06:00",
+      "closes": "23:00",
+      "lateClose": {
+        "days": [
+          "Fri",
+          "Sat"
+        ],
+        "closes": "24:00"
+      },
+      "closedDays": [],
+      "pitches": [
+        {
+          "id": "VN-C1",
+          "sport": "box_cricket",
+          "label": "Cricket box 1"
+        },
+        {
+          "id": "VN-C2",
+          "sport": "box_cricket",
+          "label": "Cricket box 2"
+        }
+      ]
+    },
+    {
+      "id": "RAU",
+      "name": "Khelbaadi Rau",
+      "area": "Rau, Indore",
+      "opens": "06:00",
+      "closes": "22:00",
+      "lateClose": null,
+      "closedDays": [],
+      "pitches": [
+        {
+          "id": "RAU-C1",
+          "sport": "box_cricket",
+          "label": "Cricket box"
+        },
+        {
+          "id": "RAU-F1",
+          "sport": "football_5",
+          "label": "5-a-side football"
+        }
+      ]
+    },
+    {
+      "id": "PL",
+      "name": "Khelbaadi Palasia",
+      "area": "Palasia, Indore",
+      "opens": "07:00",
+      "closes": "23:00",
+      "lateClose": null,
+      "closedDays": [
+        "Mon"
+      ],
+      "pitches": [
+        {
+          "id": "PL-F1",
+          "sport": "football_5",
+          "label": "5-a-side football (rooftop)"
+        }
+      ]
+    }
+  ]
+}

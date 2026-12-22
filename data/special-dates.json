@@ -1,0 +1,33 @@
+{
+  "surchargePaise": 20000,
+  "dates": [
+    {
+      "date": "2026-12-03",
+      "label": "Winter football cup finals night (all venues)"
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Winter box-cricket league finals (all venues)"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "Christmas"
+    },
+    {
+      "date": "2026-12-27",
+      "label": "Khelbaadi anniversary day (all venues)"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "New Year's Eve"
+    },
+    {
+      "date": "2027-01-01",
+      "label": "New Year's Day"
+    },
+    {
+      "date": "2027-01-26",
+      "label": "Republic Day"
+    }
+  ]
+}

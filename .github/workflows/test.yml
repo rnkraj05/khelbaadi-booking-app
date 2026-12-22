@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Provided tests and your tests
+        run: npm test
+      - name: Replay the self-check day (must match every expected response)
+        run: npm run replay -- data/replay-2026-11-28.jsonl
+      - name: Replay the proof day
+        run: npm run replay -- data/replay-2026-12-05.jsonl
+      - name: The committed summaries match this run
+        run: |
+          git status --porcelain replay-output/
+          test -z "$(git status --porcelain replay-output/)"

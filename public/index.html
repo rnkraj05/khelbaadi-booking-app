@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a slot - Khelbaadi Turfs (fictional)</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <p class="brand">Khelbaadi Turfs <span>(fictional)</span></p>
+    <p class="tag">Box cricket and 5-a-side football in Indore. One-hour slots.</p>
+  </header>
+
+  <main>
+    <section class="pickers" aria-label="Choose a pitch and a date">
+      <label>Pitch
+        <select id="pitch"></select>
+      </label>
+      <label>Date
+        <input id="date" type="date">
+      </label>
+      <button id="refresh" type="button">Show slots</button>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section aria-labelledby="grid-title">
+      <h2 id="grid-title">Slots</h2>
+      <ul id="grid" class="grid"></ul>
+      <p class="legend">
+        <span class="chip free">free</span>
+        <span class="chip held">held by someone</span>
+        <span class="chip booked">booked</span>
+        <span class="chip closed">closed</span>
+      </p>
+    </section>
+
+    <dialog id="hold-dialog">
+      <form id="hold-form" method="dialog">
+        <h2 id="hold-title">Hold this slot</h2>
+        <p id="hold-summary"></p>
+        <label>Your name <input id="name" name="name" autocomplete="given-name" required minlength="2" maxlength="40"></label>
+        <label>Mobile number <input id="phone" name="phone" inputmode="tel" autocomplete="tel" required placeholder="98xxx xxxxx"></label>
+        <p id="hold-error" class="error" role="alert"></p>
+        <div class="actions">
+          <button id="hold-btn" type="submit" value="hold">Hold for 10 minutes</button>
+          <button type="button" id="hold-cancel">Back</button>
+        </div>
+      </form>
+      <div id="held" hidden>
+        <h2>Slot held</h2>
+        <p id="held-summary"></p>
+        <p class="countdown">Confirm within <strong id="countdown">10:00</strong></p>
+        <div class="actions">
+          <button id="confirm-btn" type="button">Confirm booking</button>
+          <button id="release-btn" type="button">Release slot</button>
+        </div>
+        <p id="held-error" class="error" role="alert"></p>
+      </div>
+      <div id="booked" hidden>
+        <h2>Booked</h2>
+        <p id="booked-summary"></p>
+        <p>Show this reference at the desk: <strong id="booking-ref"></strong></p>
+        <div class="actions"><button id="done-btn" type="button">Done</button></div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer>
+    <p>Practice project for a Torodo internship task. Khelbaadi Turfs is a made-up business; no real bookings are made.</p>
+  </footer>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
